@@ -1,1 +1,1 @@
-# Prototipo-web-compresi-n-lectora
+# Prototipo-web-compresion-lectora
